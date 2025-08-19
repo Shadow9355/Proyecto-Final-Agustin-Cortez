@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nombre": "Zapatillas", "precio": 12000, "imagen": "Assets/Zapatillas.jpg"},
+    { "id": 2, "nombre": "Camiseta", "precio": 5000, "imagen": "Assets/Camiseta.jpg"},
+    { "id": 3, "nombre": "Pantalon", "precio": 8000, "imagen": "Assets/Pantalon.jpg"},
+    { "id": 4, "nombre": "Gorra", "precio": 6000, "imagen": "Assets/Gorra.jpg"},
+    { "id": 5, "nombre": "Sweter", "precio": 10000, "imagen": "Assets/Sweter.jpg"},
+    { "id": 6, "nombre": "Bolso", "precio": 17000, "imagen": "Assets/Bolso.jpg"}
+]
